@@ -215,6 +215,7 @@ This category includes **documentation tooling and first-party transparency arti
 | [Cohere Model Cards](https://docs.cohere.com/docs/responsible-use) | 🔒 Vendor resource | Cohere Model Cards are first-party documents describing model specifications, intended and unintended uses, language coverage, safety evaluations, limitations, and responsible-use considerations. |
 | [IBM AI FactSheets 360](https://research.ibm.com/blog/aifactsheets) | 🔒 Vendor resource | IBM AI FactSheets 360 is a first-party methodology and resource collection for documenting model purpose, performance, datasets, characteristics, governance context, and stakeholder-specific facts. |
 | [CyclOps Model Report Cards](https://github.com/VectorInstitute/cyclops) | 🟢 Open source | CyclOps Model Report Cards are generated through the open-source CyclOps reporting API to document performance, slices, thresholds, and periodic evaluation results for clinical machine-learning models. |
+| [AI Tool Safety Ratings](https://simgate.net) | 🔒 Commercial | AI Tool Safety Ratings is a free public directory of Safe, Careful, or Avoid verdicts on whether an AI tool is reasonable for ordinary business data, with each factual line taken from a vendor page the editors opened. |
 
 ## AI Security, Guardrails, and Policy Enforcement
 
