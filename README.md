@@ -130,6 +130,7 @@ These products translate laws, standards, internal policies, and risk taxonomies
 | [AI Verify Testing Framework](https://github.com/aiverify-foundation/aiverify) | 🟢 Open source | AI Verify Testing Framework is an open-source toolkit and workbench for running technical tests, process checks, and reporting against responsible-AI principles and selected governance requirements. |
 | [METR Vivaria](https://github.com/METR/vivaria) | 🟢 Open source | METR Vivaria is an open-source platform for running agent evaluations in isolated task environments, recording trajectories, scoring outcomes, and supporting human review of evaluation evidence. |
 | [PyRIT](https://github.com/Azure/PyRIT) | 🟢 Open source | PyRIT is Microsoft's open-source framework for orchestrating generative-AI red teaming, recording prompts and responses, applying scorers, and reproducing attack campaigns across target systems. |
+| [keptproof](https://github.com/amirttl-star/Keptproofmh) | 🟢 Open source | keptproof is an open-source public-alpha toolkit for mental health AI assurance using paired conversation scenarios, cross-release comparisons and structured referral-consent evidence checks; it has not been clinically validated. |
 
 ## Model Monitoring and Validation
 
