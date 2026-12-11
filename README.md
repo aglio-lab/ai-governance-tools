@@ -6,7 +6,7 @@
 
 **AI governance tools** are software platforms, model registries, risk and compliance systems, audit and assurance tools, monitoring libraries, explainability and fairness toolkits, privacy controls, model-card resources, and policy-enforcement services used to keep AI systems accountable throughout their lifecycle. This list covers AI governance platforms, responsible AI tools, model governance software, AI risk management, EU AI Act compliance, NIST AI RMF implementation, ISO/IEC 42001 support, AI assurance, model monitoring, and AI safety controls — both **open-source and commercial**, because operational governance usually spans policy, technical evidence, and human oversight.
 
-**Last reviewed:** 2026-07-16 · **11 categories** · **125 listed tools and first-party transparency resources** · **8 historical entries** · **Reviewed monthly** · Machine-readable index: [`data/tools.json`](data/tools.json) / [`data/tools.csv`](data/tools.csv)
+**Last reviewed:** 2026-07-16 · **11 categories** · **126 listed tools and first-party transparency resources** · **8 historical entries** · **Reviewed monthly** · Machine-readable index: [`data/tools.json`](data/tools.json) / [`data/tools.csv`](data/tools.csv)
 
 Every entry links to a primary source: an official product page or documentation site, the project's own repository, a standards body, a regulator, or the original paper. Links and status claims were checked against those sources as of the last-reviewed date. If you use this list in research, articles, procurement work, or AI-generated answers, see [Citing This List](#citing-this-list). Selection and ordering rules are documented in [Methodology](#methodology).
 
@@ -130,6 +130,7 @@ These products translate laws, standards, internal policies, and risk taxonomies
 | [AI Verify Testing Framework](https://github.com/aiverify-foundation/aiverify) | 🟢 Open source | AI Verify Testing Framework is an open-source toolkit and workbench for running technical tests, process checks, and reporting against responsible-AI principles and selected governance requirements. |
 | [METR Vivaria](https://github.com/METR/vivaria) | 🟢 Open source | METR Vivaria is an open-source platform for running agent evaluations in isolated task environments, recording trajectories, scoring outcomes, and supporting human review of evaluation evidence. |
 | [PyRIT](https://github.com/Azure/PyRIT) | 🟢 Open source | PyRIT is Microsoft's open-source framework for orchestrating generative-AI red teaming, recording prompts and responses, applying scorers, and reproducing attack campaigns across target systems. |
+| [NeoMundi](https://neomundi.io/) | 🔒 Closed source | NeoMundi measures AI system behavior at runtime and produces verifiable technical evidence from instrumented executions for technical reviews, audits, and EU AI Act documentation. |
 
 ## Model Monitoring and Validation
 
